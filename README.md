@@ -13,7 +13,7 @@
 - 🔬 Interested in understanding biological systems through computational and quantitative approaches.
 - 🧬 Research interests: Cancer Biology, Bioinformatics, Systems Biology and Metabolic Modelling.
 - 💻 Exploring machine learning, scientific computing and biomedical data science.
-- 🌍 Founder of [Ghana Computational Biosciences Network (GCBN)](https://github.com/).
+- 🌍 Founder of [Ghana Computational Biosciences Network (GCBN)](https://www.linkedin.com/company/ghana-computational-biosciences-network).
 - 💬 Ask me about Biochemistry, Molecular Biology, Bioinformatics and Computational Biology.
 - 📫 Reach me: **nanaadomakoansah@gmail.com**
 - ⚡ Fun fact: I love stand-up comedy.
